@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Noble Quran: free on iPhone and Android</title>
+<meta name="description" content="Free on iPhone and Android. Tajweed in colour, recitation word by word, nine languages. No ads, no tracking.">
+<link rel="icon" href="img/icon.png">
+<link rel="canonical" href="https://fbugri-rgb.github.io/noble-quran/app.html">
+<meta name="theme-color" content="#150208">
+<!--
+  The link to share. Messengers read the preview below without running any
+  script; a phone that opens the page is sent on to its own store, so one
+  link serves both. The card is img/share-<lang>.jpg, made by
+  tool/share_cards.mjs; the build swaps -en for each language.
+-->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Noble Quran">
+<meta property="og:title" content="The Noble Quran: free on iPhone and Android">
+<meta property="og:description" content="Tajweed in colour, recitation word by word, nine languages. No ads, no tracking.">
+<meta property="og:url" content="https://fbugri-rgb.github.io/noble-quran/app.html">
+<meta property="og:image" content="https://fbugri-rgb.github.io/noble-quran/img/share-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Noble Quran on a phone, with the App Store and Google Play badges.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://fbugri-rgb.github.io/noble-quran/img/share-en.jpg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Alegreya+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.get{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+  text-align:center;padding:2.5rem 1.25rem;gap:1.1rem}
+.get .icon{width:112px;height:112px;border-radius:25px;box-shadow:0 .8rem 2rem rgba(0,0,0,.55)}
+.get h1{font-family:'Amiri',Georgia,serif;font-weight:400;font-size:clamp(2rem,6vw,2.8rem);line-height:1.1}
+.get .ar{font-family:'Amiri',serif;color:var(--gold-bright);font-size:1.4rem;direction:rtl}
+.get p{max-width:34ch;margin:0 auto}
+.stores{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:.6rem}
+.stores img{height:52px;width:auto;display:block}
+.get .more{margin-top:1.2rem;font-size:.95rem}
+</style>
+<link rel="alternate" hreflang="en" href="https://fbugri-rgb.github.io/noble-quran/app.html">
+<link rel="alternate" hreflang="de" href="https://fbugri-rgb.github.io/noble-quran/de/app.html">
+<link rel="alternate" hreflang="es" href="https://fbugri-rgb.github.io/noble-quran/es/app.html">
+<link rel="alternate" hreflang="fr" href="https://fbugri-rgb.github.io/noble-quran/fr/app.html">
+<link rel="alternate" hreflang="id" href="https://fbugri-rgb.github.io/noble-quran/id/app.html">
+<link rel="alternate" hreflang="it" href="https://fbugri-rgb.github.io/noble-quran/it/app.html">
+<link rel="alternate" hreflang="nl" href="https://fbugri-rgb.github.io/noble-quran/nl/app.html">
+<link rel="alternate" hreflang="ru" href="https://fbugri-rgb.github.io/noble-quran/ru/app.html">
+<link rel="alternate" hreflang="tr" href="https://fbugri-rgb.github.io/noble-quran/tr/app.html">
+<link rel="alternate" hreflang="x-default" href="https://fbugri-rgb.github.io/noble-quran/app.html">
+</head>
+<body>
+<main class="get">
+  <img class="icon" src="img/icon_256.jpg" alt="">
+  <h1>The Noble Quran</h1>
+  <div class="ar" lang="ar">القرآن الكريم</div>
+  <p>Free on iPhone and Android. Tajweed in colour, recitation word by word, nine languages. No ads, no tracking.</p>
+  <div class="stores">
+    <a href="https://apps.apple.com/app/id6812998297"><img src="img/badges/appstore-en.svg" alt="Download on the App Store"></a>
+    <a href="https://play.google.com/store/apps/details?id=com.fbugri.noble_quran"><img src="img/badges/googleplay-en.png" alt="Get it on Google Play"></a>
+  </div>
+  <a class="more" href="index.html">More about the app</a>
+</main>
+<footer><nav class="langs" data-nt aria-label="Language"><span aria-current="true">English</span> · <a href="de/app.html" hreflang="de">Deutsch</a> · <a href="es/app.html" hreflang="es">Español</a> · <a href="fr/app.html" hreflang="fr">Français</a> · <a href="id/app.html" hreflang="id">Bahasa Indonesia</a> · <a href="it/app.html" hreflang="it">Italiano</a> · <a href="nl/app.html" hreflang="nl">Nederlands</a> · <a href="ru/app.html" hreflang="ru">Русский</a> · <a href="tr/app.html" hreflang="tr">Türkçe</a></nav>
+</footer>
+<script>
+/* A phone goes straight to its own store; anything else stays on this page
+   with both badges. ?stay keeps a phone here, for checking the page itself. */
+(function(){
+  if (/[?&]stay\b/.test(location.search)) return;
+  var ua = navigator.userAgent || '';
+  var ios = /iPhone|iPad|iPod/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1);
+  if (ios) location.replace('https://apps.apple.com/app/id6812998297');
+  else if (/Android/.test(ua)) location.replace('https://play.google.com/store/apps/details?id=com.fbugri.noble_quran');
+})();
+</script>
+</body>
+</html>

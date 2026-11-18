@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Noble Quran</title>
-<meta name="description" content="A Quran reader for iPhone, set the way a manuscript is set. Tajweed coloured into the letters, word-by-word recitation, and a cover that records every day you read.">
+<meta name="description" content="A Quran reader for iPhone and Android, set the way a manuscript is set. Tajweed coloured into the letters, word-by-word recitation, and a cover that records every day you read.">
 <link rel="icon" href="img/icon.png">
 <link rel="canonical" href="https://fbugri-rgb.github.io/noble-quran/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Noble Quran">
 <meta property="og:title" content="The Noble Quran">
-<meta property="og:description" content="A Quran reader for iPhone, set the way a manuscript is set. Tajweed coloured into the letters, recitation followed word by word, and a cover worked by reading.">
+<meta property="og:description" content="A Quran reader for iPhone and Android, set the way a manuscript is set. Tajweed coloured into the letters, recitation followed word by word, and a cover worked by reading.">
 <meta property="og:url" content="https://fbugri-rgb.github.io/noble-quran/">
 <meta property="og:image" content="https://fbugri-rgb.github.io/noble-quran/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -18,7 +18,7 @@
 <meta property="og:image:alt" content="The Noble Quran: an iPhone showing an illuminated gold book cover.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="The Noble Quran">
-<meta name="twitter:description" content="A Quran reader for iPhone, set the way a manuscript is set. Tajweed coloured into the letters, recitation followed word by word, and a cover worked by reading.">
+<meta name="twitter:description" content="A Quran reader for iPhone and Android, set the way a manuscript is set. Tajweed coloured into the letters, recitation followed word by word, and a cover worked by reading.">
 <meta name="twitter:image" content="https://fbugri-rgb.github.io/noble-quran/img/og.jpg">
 <meta name="theme-color" content="#150208">
 
@@ -568,29 +568,17 @@
       long, so that what gets built next is what people actually reach for, and what gets fixed
       first is what is actually in the way. No identifier, no profile, nothing that could say
       who was reading what.</p>
-    <div style="display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem">
-      <a class="btn btn-gold" href="#">Download on the App Store</a>
+    <!-- The official badges, in each language: the build swaps -en for the
+         page's own. Google's transparent margin is trimmed so the two sit at
+         the same height. -->
+    <div class="stores" aria-label="Download">
+      <a href="https://apps.apple.com/app/id6812998297"><img src="img/badges/appstore-en.svg" alt="Download on the App Store" height="54"></a>
+      <a href="https://play.google.com/store/apps/details?id=com.fbugri.noble_quran"><img src="img/badges/googleplay-en.png" alt="Get it on Google Play" height="54"></a>
+    </div>
+    <div style="display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem">
       <a class="btn btn-quiet" href="support.html#contact">Support &amp; feedback</a>
       <a class="btn btn-quiet" href="privacy.html">Read the privacy policy</a>
     </div>
-
-    <!-- Both platforms, said plainly. These are drawn marks, not the official
-         App Store and Google Play badges: those have their own artwork and
-         rules, and neither may be shown until the app is actually listed. -->
-    <ul class="platforms" aria-label="Supported platforms">
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path d="M16.4 12.7c0-2.2 1.8-3.3 1.9-3.4-1-1.5-2.6-1.7-3.2-1.7-1.4-.1-2.7.8-3.3.8-.7 0-1.7-.8-2.8-.8-1.5 0-2.8.8-3.6 2.1-1.5 2.7-.4 6.6 1.1 8.8.7 1 1.6 2.2 2.7 2.2 1.1 0 1.5-.7 2.8-.7 1.3 0 1.6.7 2.8.7 1.2 0 1.9-1.1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.4s-2.2-.9-2.2-3.5zM14.3 5.9c.6-.7 1-1.7.9-2.7-.9 0-2 .6-2.6 1.3-.6.6-1.1 1.7-.9 2.6 1 .1 2-.5 2.6-1.2z"/>
-        </svg>
-        <span>iPhone &amp; iPad</span>
-      </li>
-      <li>
-        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-          <path d="M6.2 9.3h11.6v7.4a1 1 0 0 1-1 1h-.9v2.5a1.2 1.2 0 1 1-2.4 0v-2.5h-2.6v2.5a1.2 1.2 0 1 1-2.4 0v-2.5h-.9a1 1 0 0 1-1-1V9.3zM4.3 9.6a1.2 1.2 0 0 1 1.2 1.2v4.3a1.2 1.2 0 1 1-2.4 0v-4.3a1.2 1.2 0 0 1 1.2-1.2zm15.4 0a1.2 1.2 0 0 1 1.2 1.2v4.3a1.2 1.2 0 1 1-2.4 0v-4.3a1.2 1.2 0 0 1 1.2-1.2zM8.4 4.2l.9 1.6a5.9 5.9 0 0 1 5.4 0l.9-1.6a.3.3 0 1 1 .5.3l-.9 1.6a5 5 0 0 1 2.6 4H6.2a5 5 0 0 1 2.6-4l-.9-1.6a.3.3 0 1 1 .5-.3zM9.5 7.1a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2zm5 0a.6.6 0 1 0 0 1.2.6.6 0 0 0 0-1.2z"/>
-        </svg>
-        <span>Android</span>
-      </li>
-    </ul>
   </div>
 </section>
 

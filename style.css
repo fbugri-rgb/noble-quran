@@ -133,3 +133,7 @@ footer{padding:3rem 0 4rem;color:var(--faint);font-size:.92rem}
 }
 .platforms li{display:flex;align-items:center;gap:.55rem}
 .platforms svg{width:1.3rem;height:1.3rem;fill:var(--gold-dim);flex:none}
+
+/* The store badges: official artwork, kept at one height. */
+.stores{display:flex;gap:.8rem;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:1.8rem}
+.stores img{height:54px;width:auto;display:block}

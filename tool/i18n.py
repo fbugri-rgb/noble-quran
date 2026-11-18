@@ -36,7 +36,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STRINGS = ROOT / 'strings'
-PAGES = ['index.html', 'privacy.html', 'support.html']
+PAGES = ['index.html', 'privacy.html', 'support.html', 'app.html']
 
 SKIP_TAGS = {'script', 'style'}
 
@@ -260,6 +260,13 @@ def localise(markup: str, code: str, page: str, languages: list[str]) -> str:
     # with a perfectly translated masthead turned out to be.
     markup = re.sub(r"(['\"])img/", r"\1../img/", markup)
     markup = markup.replace('content="' + SITE, 'content="' + SITE + f'{code}/')
+    # Images live once, at the root. The line above sent og:image to
+    # /nl/img/og.jpg, which does not exist, so every translated page was
+    # shared with no picture at all.
+    markup = markup.replace(SITE + f'{code}/img/', SITE + 'img/')
+    # The store badges and the share card exist in every language; the
+    # English page names the -en file and each language takes its own.
+    markup = re.sub(r'(img/(?:badges/appstore|badges/googleplay|share))-en\.', rf'\1-{code}.', markup)
     markup = markup.replace('href="' + SITE, 'href="' + SITE + f'{code}/')
     markup = markup.replace('</head>', alternates(page, languages) + '\n</head>', 1)
     markup = markup.replace('</footer>', switcher(code, page, languages) + '\n</footer>', 1)
