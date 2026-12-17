@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vertel het verder · The Noble Quran</title>
+<meta name="description" content="Een poster en stickers met een QR-code voor de gratis Quran-app, om te printen en op te hangen in moskeeën, scholen en buurthuizen.">
+<link rel="icon" href="../img/icon.png">
+<link rel="canonical" href="https://fbugri-rgb.github.io/noble-quran/nl/spread.html">
+<meta name="theme-color" content="#150208">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="De Edele Quran">
+<meta property="og:title" content="Vertel het verder: een poster en stickers voor The Noble Quran">
+<meta property="og:description" content="Print een poster of stickers met een QR-code voor de gratis Quran-app en hang ze op in moskeeën, scholen en buurthuizen.">
+<meta property="og:url" content="https://fbugri-rgb.github.io/noble-quran/nl/spread.html">
+<meta property="og:image" content="https://fbugri-rgb.github.io/noble-quran/img/share-nl.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Noble Quran op een telefoon, met de badges van de App Store en Google Play.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+.spread{max-width:980px;margin:0 auto;padding:3rem 1.25rem 2rem}
+.spread h1{font-family:'Amiri',Georgia,serif;font-weight:400;font-size:clamp(2.1rem,5vw,3rem);text-align:center}
+.spread .lede{text-align:center;max-width:56ch;margin:1rem auto 0}
+.verse{margin:2.4rem auto 0;max-width:46rem;text-align:center;border-top:1px solid color-mix(in srgb,var(--gold) 45%,transparent);
+  border-bottom:1px solid color-mix(in srgb,var(--gold) 45%,transparent);padding:1.6rem 0}
+.verse .ar{font-family:'Amiri Quran',serif;font-size:1.65rem;line-height:2.1;direction:rtl}
+.verse .tr{font-family:'Amiri',serif;font-style:italic;font-size:1.15rem;margin-top:.7rem}
+.verse .ref{font-size:.9rem;opacity:.75;margin-top:.5rem}
+.kits{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;margin-top:2.6rem}
+.kit{background:color-mix(in srgb,var(--gold) 7%,transparent);border:1px solid color-mix(in srgb,var(--gold) 28%,transparent);
+  border-radius:10px;padding:1.4rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.kit h2{font-family:'Amiri',serif;font-weight:700;font-size:1.4rem}
+.kit img.preview{width:100%;max-width:220px;height:auto;border-radius:4px;box-shadow:0 .6rem 1.6rem rgba(0,0,0,.45)}
+.kit img.qr{width:200px;height:200px;background:#fff;border-radius:8px;padding:6px}
+.kit p{font-size:.95rem;max-width:30ch}
+.kit .links{display:flex;flex-direction:column;gap:.5rem;margin-top:auto;width:100%;align-items:center}
+.spread .note{text-align:center;font-size:.9rem;opacity:.75;margin:2rem auto 0;max-width:60ch}
+footer{text-align:center;padding:1rem 1.25rem 2.5rem}
+</style>
+<link rel="alternate" hreflang="en" href="https://fbugri-rgb.github.io/noble-quran/spread.html">
+<link rel="alternate" hreflang="de" href="https://fbugri-rgb.github.io/noble-quran/de/spread.html">
+<link rel="alternate" hreflang="es" href="https://fbugri-rgb.github.io/noble-quran/es/spread.html">
+<link rel="alternate" hreflang="fr" href="https://fbugri-rgb.github.io/noble-quran/fr/spread.html">
+<link rel="alternate" hreflang="id" href="https://fbugri-rgb.github.io/noble-quran/id/spread.html">
+<link rel="alternate" hreflang="it" href="https://fbugri-rgb.github.io/noble-quran/it/spread.html">
+<link rel="alternate" hreflang="nl" href="https://fbugri-rgb.github.io/noble-quran/nl/spread.html">
+<link rel="alternate" hreflang="ru" href="https://fbugri-rgb.github.io/noble-quran/ru/spread.html">
+<link rel="alternate" hreflang="tr" href="https://fbugri-rgb.github.io/noble-quran/tr/spread.html">
+<link rel="alternate" hreflang="x-default" href="https://fbugri-rgb.github.io/noble-quran/spread.html">
+</head>
+<body>
+<main class="spread">
+  <h1>Vertel het verder</h1>
+  <p class="lede">Print een poster of een vel stickers en hang ze op waar moslims samenkomen: de moskee, een Koranschool, een buurthuis of een studentenruimte. Iedereen kan de code scannen en de app gratis installeren.</p>
+
+  <!-- The verse comes from print/data.json, the Tanzil text and the
+       translation each language uses in the app. It is written in by the
+       script below rather than typed here, so the translation pipeline never
+       touches it. -->
+  <div class="verse" id="verse">
+    <div class="ar" lang="ar" data-nt></div>
+    <div class="tr" data-nt></div>
+    <div class="ref" data-nt></div>
+  </div>
+
+  <div class="kits">
+    <section class="kit">
+      <h2>Poster</h2>
+      <img class="preview" src="../img/print/poster-nl.jpg" alt="De poster: de QR-code, de twee storebadges en het vers.">
+      <p>A4, voor een prikbord. Print goed op een gewone printer.</p>
+      <div class="links"><a class="btn btn-gold" href="../downloads/poster-nl.pdf" download>Download de poster (pdf)</a></div>
+    </section>
+    <section class="kit">
+      <h2>Stickers</h2>
+      <img class="preview" src="../img/print/sticker-nl.png" alt="Een ronde sticker met de QR-code.">
+      <p>Zes ronde stickers van 80 mm op één A4-vel, of één sticker in hoge resolutie voor een drukkerij.</p>
+      <div class="links">
+        <a class="btn btn-gold" href="../downloads/stickers-nl.pdf" download>Download het stickervel (pdf)</a>
+        <a class="btn btn-quiet" href="../downloads/sticker-nl.png" download>Eén sticker voor een drukkerij (png)</a>
+      </div>
+    </section>
+    <section class="kit">
+      <h2>QR-code</h2>
+      <img class="qr" src="../img/qr/qr-nl.svg" alt="QR-code die The Noble Quran opent in de App Store of op Google Play.">
+      <p>Alleen de code, voor een nieuwsbrief, een presentatie of je eigen ontwerp. Hij opent op elke telefoon de juiste store.</p>
+      <div class="links">
+        <a class="btn btn-quiet" href="../img/qr/qr-nl.png" download>QR-code (png)</a>
+        <a class="btn btn-quiet" href="../img/qr/qr-nl.svg" download>QR-code (svg)</a>
+      </div>
+    </section>
+  </div>
+  <p class="note">Vraag eerst toestemming voordat je een poster of sticker ophangt op een plek die niet van jou is.</p>
+</main>
+<footer><nav class="langs" data-nt aria-label="Taal"><span aria-current="true">English</span> · <a href="de/spread.html" hreflang="de">Deutsch</a> · <a href="es/spread.html" hreflang="es">Español</a> · <a href="fr/spread.html" hreflang="fr">Français</a> · <a href="id/spread.html" hreflang="id">Bahasa Indonesia</a> · <a href="it/spread.html" hreflang="it">Italiano</a> · <a href="nl/spread.html" hreflang="nl">Nederlands</a> · <a href="ru/spread.html" hreflang="ru">Русский</a> · <a href="tr/spread.html" hreflang="tr">Türkçe</a></nav>
+<nav class="langs" data-nt aria-label="Language"><a href="../spread.html" hreflang="en">English</a> · <a href="../de/spread.html" hreflang="de">Deutsch</a> · <a href="../es/spread.html" hreflang="es">Español</a> · <a href="../fr/spread.html" hreflang="fr">Français</a> · <a href="../id/spread.html" hreflang="id">Bahasa Indonesia</a> · <a href="../it/spread.html" hreflang="it">Italiano</a> · <span aria-current="true">Nederlands</span> · <a href="../ru/spread.html" hreflang="ru">Русский</a> · <a href="../tr/spread.html" hreflang="tr">Türkçe</a></nav>
+</footer>
+<script>
+(function(){
+  'use strict';
+  var lang = document.documentElement.lang || 'en';
+  var root = lang === 'en' ? '' : '../';
+  var names = {en:'Surah',nl:'Soera',fr:'Sourate',de:'Sure',es:'Sura',it:'Sura',tr:'Sure',id:'Surah',ru:'Сура'};
+  fetch(root + 'print/data.json').then(function(r){ return r.json(); }).then(function(d){
+    var v = document.getElementById('verse');
+    var t = d.translations[lang] || d.translations.en;
+    v.querySelector('.ar').textContent = d.arabic;
+    v.querySelector('.tr').textContent = '“' + t.text + '”';
+    v.querySelector('.ref').textContent = (names[lang] || 'Surah') + ' ' + d.surah_en + ' · ' + d.verse +
+      ' · Tanzil · ' + t.translator;
+  }).catch(function(){ document.getElementById('verse').hidden = true; });
+})();
+</script>
+</body>
+</html>

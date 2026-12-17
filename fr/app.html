@@ -40,6 +40,13 @@
 .stores{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:.6rem}
 .stores img{height:52px;width:auto;display:block}
 .get .more{margin-top:1.2rem;font-size:.95rem}
+footer{text-align:center;padding:0 1.25rem 2rem}
+/* On a computer the badges are no use to a phone, so the code is offered too.
+   A phone never sees this: it has already been sent to its store. */
+.scan{display:flex;flex-direction:column;align-items:center;gap:.5rem;margin-top:.8rem}
+.scan img{width:170px;height:170px;background:#fff;border-radius:8px;padding:6px}
+.scan span{font-size:.9rem;opacity:.8}
+@media (max-width:700px){.scan{display:none}}
 </style>
 <link rel="alternate" hreflang="en" href="https://fbugri-rgb.github.io/noble-quran/app.html">
 <link rel="alternate" hreflang="de" href="https://fbugri-rgb.github.io/noble-quran/de/app.html">
@@ -62,9 +69,11 @@
     <a href="https://apps.apple.com/app/id6812998297"><img src="../img/badges/appstore-fr.svg" alt="Télécharger dans l&#x27;App Store"></a>
     <a href="https://play.google.com/store/apps/details?id=com.fbugri.noble_quran"><img src="../img/badges/googleplay-fr.png" alt="Disponible sur Google Play"></a>
   </div>
-  <a class="more" href="index.html">En savoir plus sur l'app</a>
+  <div class="scan"><img src="../img/qr/qr-fr.svg" alt="Code QR pour The Noble Quran"><span>Scannez avec l'appareil photo de votre téléphone</span></div>
+  <div class="more"><a href="index.html">En savoir plus sur l'app</a> · <a href="spread.html">Faites passer le mot</a></div>
 </main>
-<footer><nav class="langs" data-nt aria-label="Language"><a href="../app.html" hreflang="en">English</a> · <a href="../de/app.html" hreflang="de">Deutsch</a> · <a href="../es/app.html" hreflang="es">Español</a> · <span aria-current="true">Français</span> · <a href="../id/app.html" hreflang="id">Bahasa Indonesia</a> · <a href="../it/app.html" hreflang="it">Italiano</a> · <a href="../nl/app.html" hreflang="nl">Nederlands</a> · <a href="../ru/app.html" hreflang="ru">Русский</a> · <a href="../tr/app.html" hreflang="tr">Türkçe</a></nav>
+<footer><nav class="langs" data-nt aria-label="Langue"><span aria-current="true">English</span> · <a href="de/app.html" hreflang="de">Deutsch</a> · <a href="es/app.html" hreflang="es">Español</a> · <a href="fr/app.html" hreflang="fr">Français</a> · <a href="id/app.html" hreflang="id">Bahasa Indonesia</a> · <a href="it/app.html" hreflang="it">Italiano</a> · <a href="nl/app.html" hreflang="nl">Nederlands</a> · <a href="ru/app.html" hreflang="ru">Русский</a> · <a href="tr/app.html" hreflang="tr">Türkçe</a></nav>
+<nav class="langs" data-nt aria-label="Language"><a href="../app.html" hreflang="en">English</a> · <a href="../de/app.html" hreflang="de">Deutsch</a> · <a href="../es/app.html" hreflang="es">Español</a> · <span aria-current="true">Français</span> · <a href="../id/app.html" hreflang="id">Bahasa Indonesia</a> · <a href="../it/app.html" hreflang="it">Italiano</a> · <a href="../nl/app.html" hreflang="nl">Nederlands</a> · <a href="../ru/app.html" hreflang="ru">Русский</a> · <a href="../tr/app.html" hreflang="tr">Türkçe</a></nav>
 </footer>
 <script>
 /* A phone goes straight to its own store; anything else stays on this page

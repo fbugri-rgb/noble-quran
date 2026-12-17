@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Print materials source</title>
+<!--
+  The source for downloads/poster-<lang>.pdf, downloads/stickers-<lang>.pdf
+  and downloads/sticker-<lang>.png. Rendered by tool/print_materials.mjs,
+  which passes ?kind=poster|stickers|sticker&lang=<code> and injects the
+  verse from print/data.json as window.DATA. The verse is never typed here.
+
+  The poster is light so it prints well on an ordinary office printer; the
+  stickers are dark because they go to a sticker printer, and a sticker on
+  a wall or a car window needs to read from a distance.
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:wght@400;700&family=Alegreya+Sans:wght@400;500;700&display=block" rel="stylesheet">
+<style>
+  :root{
+    --ox:#23050d; --ox-deep:#150208; --gold:#c9a227; --gold-bright:#f2dda4;
+    --parch:#f6eedd; --parch-deep:#ecdfc3; --ink:#2a1a10; --leather:#5a3d25;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  @page{size:A4;margin:0}
+  html,body{background:#fff}
+  body{font-family:'Alegreya Sans',system-ui,sans-serif;color:var(--ink)}
+  [hidden]{display:none!important}
+
+  /* ── Poster (A4) ─────────────────────────────────────────────────────── */
+  .poster{width:210mm;height:297mm;position:relative;overflow:hidden;
+    background:linear-gradient(180deg,var(--parch) 0%,var(--parch-deep) 100%);
+    padding:15mm 16mm 12mm;display:flex;flex-direction:column;align-items:center;text-align:center}
+  .poster::before{content:"";position:absolute;inset:7mm;border:.7mm solid var(--gold);border-radius:3mm}
+  .poster::after{content:"";position:absolute;inset:9mm;border:.25mm solid rgba(201,162,39,.6);border-radius:2mm}
+  .poster > *{position:relative;z-index:1}
+  .p-head{display:flex;align-items:center;gap:5mm;margin-top:2mm}
+  .p-head img{width:22mm;height:22mm;border-radius:5mm;box-shadow:0 1mm 3mm rgba(0,0,0,.25)}
+  .p-head .name{font-family:'Amiri',serif;font-size:25pt;line-height:1.05;text-align:left}
+  .p-head .ar{font-family:'Amiri',serif;font-size:17pt;color:var(--leather);display:block;direction:rtl;text-align:left}
+  .p-title{font-family:'Amiri',serif;font-weight:700;font-size:27pt;line-height:1.15;margin-top:8mm;max-width:170mm}
+  .p-sub{font-size:13pt;color:var(--leather);margin-top:2.5mm}
+  .p-qr{margin-top:8mm;background:#fff;border-radius:5mm;padding:4.5mm;box-shadow:0 1mm 4mm rgba(60,40,20,.18);
+    position:relative;width:86mm;height:86mm}
+  .p-qr img.code{width:100%;height:100%;display:block}
+  .logo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#fff;padding:1.4mm;border-radius:3.4mm}
+  .logo img{display:block;border-radius:2.6mm}
+  .p-qr .logo img{width:16mm;height:16mm}
+  .p-scan{font-weight:700;font-size:13pt;margin-top:4mm;letter-spacing:.02em}
+  .p-stores{display:flex;gap:4mm;margin-top:5mm;align-items:center}
+  .p-stores img{height:13mm;width:auto;display:block}
+  .p-verse{margin-top:auto;width:100%;border-top:.3mm solid rgba(201,162,39,.7);padding-top:6mm}
+  .p-verse .ar{font-family:'Amiri Quran',serif;font-size:17pt;line-height:2.05;direction:rtl}
+  .p-verse .tr{font-family:'Amiri',serif;font-style:italic;font-size:12pt;line-height:1.45;margin:2.5mm auto 0;max-width:165mm}
+  .p-verse .ref{font-size:10pt;color:var(--leather);margin-top:2mm;letter-spacing:.04em}
+  .p-cta{font-family:'Amiri',serif;font-weight:700;font-size:15pt;color:var(--ox);margin-top:4mm}
+  .p-foot{font-size:7.5pt;color:var(--leather);margin-top:4mm;line-height:1.5}
+
+  /* ── Stickers ────────────────────────────────────────────────────────── */
+  .sheet{width:210mm;height:297mm;padding:10mm 12mm;display:grid;grid-template-columns:repeat(2,85mm);
+    grid-template-rows:repeat(3,85mm);gap:8.5mm 12mm;justify-content:center;align-content:center;position:relative}
+  .sheet .note{position:absolute;bottom:4mm;left:0;right:0;text-align:center;font-size:7pt;color:#888}
+  .cut{width:85mm;height:85mm;border-radius:50%;border:.2mm dashed #9a9a9a;display:grid;place-items:center}
+  .sticker{width:80mm;height:80mm;border-radius:50%;background:radial-gradient(circle at 50% 38%,#3a0a17,var(--ox-deep) 72%);
+    position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fbf3e2;
+    box-shadow:inset 0 0 0 1.6mm var(--ox-deep),inset 0 0 0 2.1mm var(--gold)}
+  .s-name{font-family:'Amiri',serif;font-size:13pt;line-height:1;margin-top:-1mm}
+  .s-ar{font-family:'Amiri',serif;font-size:10pt;color:var(--gold-bright);direction:rtl;line-height:1.3}
+  .s-qr{background:#fff;border-radius:2.6mm;padding:1.6mm;width:37mm;height:37mm;position:relative;margin:1.5mm 0 1.6mm}
+  .s-qr img.code{width:100%;height:100%;display:block}
+  .s-qr .logo{padding:.8mm;border-radius:2mm}
+  .s-qr .logo img{width:7mm;height:7mm;border-radius:1.5mm}
+  .s-line{font-weight:700;font-size:8.6pt;letter-spacing:.06em;text-transform:uppercase;color:var(--gold-bright)}
+  .s-line2{font-size:7.6pt;color:#e9dcc3;margin-top:.4mm}
+
+  /* One sticker alone, for a print shop: rendered as a square image. */
+  .single{width:80mm;height:80mm;display:grid;place-items:center}
+  body.transparent,html.transparent{background:transparent}
+</style>
+</head>
+<body>
+<section class="poster" id="poster" hidden>
+  <div class="p-head"><img src="../img/icon_256.jpg" alt="">
+    <div><span class="name">The Noble Quran</span><span class="ar">القرآن الكريم</span></div></div>
+  <h1 class="p-title" data-t="title"></h1>
+  <div class="p-sub" data-t="sub"></div>
+  <div class="p-qr"><img class="code" data-qr alt=""><div class="logo"><img src="../img/icon_256.jpg" alt=""></div></div>
+  <div class="p-scan" data-t="scan"></div>
+  <div class="p-stores"><img data-badge="appstore" alt=""><img data-badge="googleplay" alt=""></div>
+  <div class="p-verse">
+    <div class="ar" id="v-ar"></div>
+    <div class="tr" id="v-tr"></div>
+    <div class="ref" id="v-ref"></div>
+    <div class="p-cta" data-t="cta"></div>
+  </div>
+  <div class="p-foot"><span id="url"></span><br><span id="credit"></span></div>
+</section>
+
+<template id="sticker-tpl">
+  <div class="sticker">
+    <div class="s-name">The Noble Quran</div>
+    <div class="s-ar">القرآن الكريم</div>
+    <div class="s-qr"><img class="code" data-qr alt=""><div class="logo"><img src="../img/icon_256.jpg" alt=""></div></div>
+    <div class="s-line" data-t="sticker1"></div>
+    <div class="s-line2" data-t="sticker2"></div>
+  </div>
+</template>
+<section class="sheet" id="stickers" hidden><div class="note" data-t="cutnote"></div></section>
+<section class="single" id="sticker" hidden></section>
+
+<script>
+const S = {
+  title:{en:'Read, listen and learn tajweed',nl:'Lees, luister en leer tajwied',fr:'Lire, écouter et apprendre le tajwid',
+    de:'Lesen, hören und Tajwid lernen',es:'Lee, escucha y aprende tajwid',it:'Leggi, ascolta e impara il tajwid',
+    tr:'Oku, dinle ve tecvid öğren',id:'Baca, dengarkan, dan pelajari tajwid',ru:'Читайте, слушайте и изучайте таджвид'},
+  sub:{en:'Free on iPhone and Android · No ads · No tracking',nl:'Gratis op iPhone en Android · Geen advertenties · Geen tracking',
+    fr:'Gratuit sur iPhone et Android · Sans publicité · Sans pistage',de:'Kostenlos für iPhone und Android · Keine Werbung · Kein Tracking',
+    es:'Gratis en iPhone y Android · Sin anuncios · Sin rastreo',it:'Gratis su iPhone e Android · Niente pubblicità · Nessun tracciamento',
+    tr:"iPhone ve Android'de ücretsiz · Reklam yok · Takip yok",id:'Gratis di iPhone dan Android · Tanpa iklan · Tanpa pelacakan',
+    ru:'Бесплатно на iPhone и Android · Без рекламы · Без слежки'},
+  scan:{en:'Scan with your phone camera',nl:'Scan met de camera van je telefoon',fr:"Scannez avec l'appareil photo de votre téléphone",
+    de:'Mit der Handykamera scannen',es:'Escanea con la cámara de tu teléfono',it:'Inquadra con la fotocamera del telefono',
+    tr:'Telefonunuzun kamerasıyla tarayın',id:'Pindai dengan kamera ponsel Anda',ru:'Наведите камеру телефона'},
+  cta:{en:'Share it with others',nl:'Deel het met anderen',fr:'Partagez-la autour de vous',de:'Teile sie mit anderen',
+    es:'Compártela con otros',it:'Condividila con gli altri',tr:'Başkalarıyla paylaşın',id:'Bagikan kepada orang lain',ru:'Поделитесь с другими'},
+  sticker1:{en:'Free Quran app',nl:'Gratis Quran-app',fr:'Appli Quran gratuite',de:'Kostenlose Quran-App',es:'App del Quran gratis',
+    it:'App gratuita del Quran',tr:'Ücretsiz Kuran uygulaması',id:'Aplikasi Al-Quran gratis',ru:'Бесплатное приложение Корана'},
+  sticker2:{en:'No ads · Scan me',nl:'Geen advertenties · Scan mij',fr:'Sans publicité · Scannez-moi',de:'Keine Werbung · Scan mich',
+    es:'Sin anuncios · Escanéame',it:'Niente pubblicità · Inquadrami',tr:'Reklamsız · Tara beni',id:'Tanpa iklan · Pindai saya',ru:'Без рекламы · Отсканируйте'},
+  cutnote:{en:'Cut along the dashed circles, or send sticker-en.png to a sticker printer (80 mm round).',
+    nl:'Knip langs de stippellijnen, of stuur sticker-nl.png naar een stickerdrukker (rond, 80 mm).',
+    fr:'Découpez le long des cercles en pointillés, ou envoyez sticker-fr.png à un imprimeur (rond, 80 mm).',
+    de:'Entlang der gestrichelten Kreise ausschneiden oder sticker-de.png an eine Druckerei schicken (rund, 80 mm).',
+    es:'Recorta por los círculos discontinuos o envía sticker-es.png a una imprenta (redondo, 80 mm).',
+    it:'Ritaglia lungo i cerchi tratteggiati o invia sticker-it.png a una tipografia (tondo, 80 mm).',
+    tr:'Kesikli dairelerden kesin veya sticker-tr.png dosyasını bir matbaaya gönderin (yuvarlak, 80 mm).',
+    id:'Gunting mengikuti lingkaran putus-putus, atau kirim sticker-id.png ke percetakan stiker (bulat, 80 mm).',
+    ru:'Вырежьте по пунктирным кругам или отправьте sticker-ru.png в типографию (круглая, 80 мм).'},
+  surah:{en:'Surah',nl:'Soera',fr:'Sourate',de:'Sure',es:'Sura',it:'Sura',tr:'Sure',id:'Surah',ru:'Сура'},
+  quran:{en:'Quran text',nl:'Korantekst',fr:'Texte du Coran',de:'Korantext',es:'Texto del Corán',it:'Testo del Corano',
+    tr:'Kuran metni',id:'Teks Al-Quran',ru:'Текст Корана'},
+  trans:{en:'Translation',nl:'Vertaling',fr:'Traduction',de:'Übersetzung',es:'Traducción',it:'Traduzione',tr:'Meal',id:'Terjemahan',ru:'Перевод'},
+};
+const q = new URLSearchParams(location.search);
+const kind = q.get('kind') || 'poster', lang = q.get('lang') || 'en';
+const D = window.DATA;
+const site = 'fbugri-rgb.github.io/noble-quran/' + (lang === 'en' ? '' : lang + '/') + 'app.html';
+
+function fill(root){
+  root.querySelectorAll('[data-t]').forEach(e => e.textContent = S[e.dataset.t][lang]);
+  root.querySelectorAll('[data-qr]').forEach(e => e.src = `../img/qr/qr-${lang}.svg`);
+  root.querySelectorAll('[data-badge]').forEach(e =>
+    e.src = `../img/badges/${e.dataset.badge}-${lang}.${e.dataset.badge === 'appstore' ? 'svg' : 'png'}`);
+}
+if (kind === 'poster') {
+  const p = document.getElementById('poster'); p.hidden = false;
+  document.getElementById('v-ar').textContent = D.arabic;
+  document.getElementById('v-tr').textContent = '“' + D.translations[lang].text + '”';
+  // The Arabic name is isolated, or the bidi algorithm moves it across the
+  // verse number and the line reads in the wrong order.
+  const ref = document.getElementById('v-ref');
+  ref.append(`${S.surah[lang]} ${D.surah_en} `);
+  const ar = document.createElement('bdi'); ar.lang = 'ar'; ar.textContent = D.surah_ar;
+  ref.append('(', ar, `) · ${D.verse}`);
+  document.getElementById('url').textContent = site;
+  document.getElementById('credit').textContent =
+    `${S.quran[lang]}: Tanzil Project (tanzil.net) · ${S.trans[lang]}: ${D.translations[lang].translator}`;
+  fill(p);
+} else {
+  const holder = document.getElementById(kind); holder.hidden = false;
+  // The single sticker is cut round by the printer: its corners must be
+  // transparent, not white.
+  if (kind === 'sticker') { document.documentElement.classList.add('transparent'); document.body.classList.add('transparent'); }
+  const n = kind === 'stickers' ? 6 : 1;
+  for (let i = 0; i < n; i++) {
+    const s = document.getElementById('sticker-tpl').content.cloneNode(true);
+    if (kind === 'stickers') { const c = document.createElement('div'); c.className = 'cut'; c.append(s); holder.insertBefore(c, holder.querySelector('.note')); }
+    else holder.append(s);
+  }
+  fill(holder);
+}
+document.documentElement.lang = lang;
+</script>
+</body>
+</html>

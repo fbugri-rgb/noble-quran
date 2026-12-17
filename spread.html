@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spread the word · The Noble Quran</title>
+<meta name="description" content="A poster and stickers with a QR code for the free Quran app, to print and put up in mosques, schools and community centres.">
+<link rel="icon" href="img/icon.png">
+<link rel="canonical" href="https://fbugri-rgb.github.io/noble-quran/spread.html">
+<meta name="theme-color" content="#150208">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Noble Quran">
+<meta property="og:title" content="Spread the word: a poster and stickers for The Noble Quran">
+<meta property="og:description" content="Print a poster or stickers with a QR code for the free Quran app, and put them up in mosques, schools and community centres.">
+<meta property="og:url" content="https://fbugri-rgb.github.io/noble-quran/spread.html">
+<meta property="og:image" content="https://fbugri-rgb.github.io/noble-quran/img/share-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Noble Quran on a phone, with the App Store and Google Play badges.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:ital,wght@0,400;0,700;1,400&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+.spread{max-width:980px;margin:0 auto;padding:3rem 1.25rem 2rem}
+.spread h1{font-family:'Amiri',Georgia,serif;font-weight:400;font-size:clamp(2.1rem,5vw,3rem);text-align:center}
+.spread .lede{text-align:center;max-width:56ch;margin:1rem auto 0}
+.verse{margin:2.4rem auto 0;max-width:46rem;text-align:center;border-top:1px solid color-mix(in srgb,var(--gold) 45%,transparent);
+  border-bottom:1px solid color-mix(in srgb,var(--gold) 45%,transparent);padding:1.6rem 0}
+.verse .ar{font-family:'Amiri Quran',serif;font-size:1.65rem;line-height:2.1;direction:rtl}
+.verse .tr{font-family:'Amiri',serif;font-style:italic;font-size:1.15rem;margin-top:.7rem}
+.verse .ref{font-size:.9rem;opacity:.75;margin-top:.5rem}
+.kits{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem;margin-top:2.6rem}
+.kit{background:color-mix(in srgb,var(--gold) 7%,transparent);border:1px solid color-mix(in srgb,var(--gold) 28%,transparent);
+  border-radius:10px;padding:1.4rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:.8rem}
+.kit h2{font-family:'Amiri',serif;font-weight:700;font-size:1.4rem}
+.kit img.preview{width:100%;max-width:220px;height:auto;border-radius:4px;box-shadow:0 .6rem 1.6rem rgba(0,0,0,.45)}
+.kit img.qr{width:200px;height:200px;background:#fff;border-radius:8px;padding:6px}
+.kit p{font-size:.95rem;max-width:30ch}
+.kit .links{display:flex;flex-direction:column;gap:.5rem;margin-top:auto;width:100%;align-items:center}
+.spread .note{text-align:center;font-size:.9rem;opacity:.75;margin:2rem auto 0;max-width:60ch}
+footer{text-align:center;padding:1rem 1.25rem 2.5rem}
+</style>
+<link rel="alternate" hreflang="en" href="https://fbugri-rgb.github.io/noble-quran/spread.html">
+<link rel="alternate" hreflang="de" href="https://fbugri-rgb.github.io/noble-quran/de/spread.html">
+<link rel="alternate" hreflang="es" href="https://fbugri-rgb.github.io/noble-quran/es/spread.html">
+<link rel="alternate" hreflang="fr" href="https://fbugri-rgb.github.io/noble-quran/fr/spread.html">
+<link rel="alternate" hreflang="id" href="https://fbugri-rgb.github.io/noble-quran/id/spread.html">
+<link rel="alternate" hreflang="it" href="https://fbugri-rgb.github.io/noble-quran/it/spread.html">
+<link rel="alternate" hreflang="nl" href="https://fbugri-rgb.github.io/noble-quran/nl/spread.html">
+<link rel="alternate" hreflang="ru" href="https://fbugri-rgb.github.io/noble-quran/ru/spread.html">
+<link rel="alternate" hreflang="tr" href="https://fbugri-rgb.github.io/noble-quran/tr/spread.html">
+<link rel="alternate" hreflang="x-default" href="https://fbugri-rgb.github.io/noble-quran/spread.html">
+</head>
+<body>
+<main class="spread">
+  <h1>Spread the word</h1>
+  <p class="lede">Print a poster or a sheet of stickers and put them up where Muslims gather: the mosque, a Quran school, a community centre or a student room. Anyone can scan the code and install the app for free.</p>
+
+  <!-- The verse comes from print/data.json, the Tanzil text and the
+       translation each language uses in the app. It is written in by the
+       script below rather than typed here, so the translation pipeline never
+       touches it. -->
+  <div class="verse" id="verse">
+    <div class="ar" lang="ar" data-nt></div>
+    <div class="tr" data-nt></div>
+    <div class="ref" data-nt></div>
+  </div>
+
+  <div class="kits">
+    <section class="kit">
+      <h2>Poster</h2>
+      <img class="preview" src="img/print/poster-en.jpg" alt="The poster: the QR code, the two store badges and the verse.">
+      <p>A4, for a notice board. Prints well on an ordinary printer.</p>
+      <div class="links"><a class="btn btn-gold" href="downloads/poster-en.pdf" download>Download the poster (PDF)</a></div>
+    </section>
+    <section class="kit">
+      <h2>Stickers</h2>
+      <img class="preview" src="img/print/sticker-en.png" alt="A round sticker with the QR code.">
+      <p>Six round stickers of 80 mm on one A4 sheet, or one sticker in high resolution for a print shop.</p>
+      <div class="links">
+        <a class="btn btn-gold" href="downloads/stickers-en.pdf" download>Download the sticker sheet (PDF)</a>
+        <a class="btn btn-quiet" href="downloads/sticker-en.png" download>One sticker for a print shop (PNG)</a>
+      </div>
+    </section>
+    <section class="kit">
+      <h2>QR code</h2>
+      <img class="qr" src="img/qr/qr-en.svg" alt="QR code that opens The Noble Quran in the App Store or on Google Play.">
+      <p>The code on its own, for a newsletter, a presentation or your own design. It opens the right store on every phone.</p>
+      <div class="links">
+        <a class="btn btn-quiet" href="img/qr/qr-en.png" download>QR code (PNG)</a>
+        <a class="btn btn-quiet" href="img/qr/qr-en.svg" download>QR code (SVG)</a>
+      </div>
+    </section>
+  </div>
+  <p class="note">Please ask before putting up a poster or sticker anywhere that is not your own.</p>
+</main>
+<footer><nav class="langs" data-nt aria-label="Language"><span aria-current="true">English</span> · <a href="de/spread.html" hreflang="de">Deutsch</a> · <a href="es/spread.html" hreflang="es">Español</a> · <a href="fr/spread.html" hreflang="fr">Français</a> · <a href="id/spread.html" hreflang="id">Bahasa Indonesia</a> · <a href="it/spread.html" hreflang="it">Italiano</a> · <a href="nl/spread.html" hreflang="nl">Nederlands</a> · <a href="ru/spread.html" hreflang="ru">Русский</a> · <a href="tr/spread.html" hreflang="tr">Türkçe</a></nav>
+</footer>
+<script>
+(function(){
+  'use strict';
+  var lang = document.documentElement.lang || 'en';
+  var root = lang === 'en' ? '' : '../';
+  var names = {en:'Surah',nl:'Soera',fr:'Sourate',de:'Sure',es:'Sura',it:'Sura',tr:'Sure',id:'Surah',ru:'Сура'};
+  fetch(root + 'print/data.json').then(function(r){ return r.json(); }).then(function(d){
+    var v = document.getElementById('verse');
+    var t = d.translations[lang] || d.translations.en;
+    v.querySelector('.ar').textContent = d.arabic;
+    v.querySelector('.tr').textContent = '“' + t.text + '”';
+    v.querySelector('.ref').textContent = (names[lang] || 'Surah') + ' ' + d.surah_en + ' · ' + d.verse +
+      ' · Tanzil · ' + t.translator;
+  }).catch(function(){ document.getElementById('verse').hidden = true; });
+})();
+</script>
+</body>
+</html>

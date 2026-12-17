@@ -1,0 +1,45 @@
+{
+ "verse": "4:85",
+ "surah_ar": "سُورَةُ النِّسَاءِ",
+ "surah_en": "An-Nisaa",
+ "arabic": "مَّن يَشْفَعْ شَفَٰعَةً حَسَنَةًۭ يَكُن لَّهُۥ نَصِيبٌۭ مِّنْهَا ۖ وَمَن يَشْفَعْ شَفَٰعَةًۭ سَيِّئَةًۭ يَكُن لَّهُۥ كِفْلٌۭ مِّنْهَا ۗ وَكَانَ ٱللَّهُ عَلَىٰ كُلِّ شَىْءٍۢ مُّقِيتًۭا",
+ "translations": {
+  "en": {
+   "text": "Whoever intercedes for a good cause will have a reward therefrom; and whoever intercedes for an evil cause will have a burden therefrom. And ever is Allah, over all things, a Keeper.",
+   "translator": "Saheeh International"
+  },
+  "nl": {
+   "text": "En wie een goede voorspraak schenkt: hem komt een aandeel daarin toe. En wie een slechte voorspraak geeft: hij draagt de last daarvan. En Allah is Almachtig over alle zaken.",
+   "translator": "Sofian S. Siregar"
+  },
+  "fr": {
+   "text": "Quiconque intercède d'une bonne intercession, en aura une part; et quiconque intercède d'une mauvaise intercession en portera une part de responsabilité. Et Allah est Puissant sur toute chose.",
+   "translator": "Muhammad Hamidullah"
+  },
+  "de": {
+   "text": "Wer (in) eine(r) gute(n Sache) Fürsprache einlegt, für den wird es einen Anteil daran geben, und wer (in) eine(r) schlechte(n Sache) Fürsprache einlegt, für den wird es ein gleiches davon geben. Und Allah ist zu allem Fähig.",
+   "translator": "A. S. F. Bubenheim and N. Elyas"
+  },
+  "es": {
+   "text": "Quien interceda por una causa justa obtendrá parte de la recompensa [de Dios], y quien interceda por una causa injusta obtendrá parte del pecado [que implica]. Dios tiene poder sobre todas las cosas.",
+   "translator": "Muhammad Isa García"
+  },
+  "it": {
+   "text": "Chi intercede di buona intercessione ne avrà una parte e chi intercede di cattiva intercessione ne sarà responsabile. Allah vigila su tutte le cose.",
+   "translator": "Hamza Roberto Piccardo"
+  },
+  "tr": {
+   "text": "Kim iyi bir işte aracılık ederse, ona onun sevabından bir pay vardır; kim de kötü bir şeyde aracılık yaparsa, ona o kötülükten bir hisse vardır. Allah, her şeyin karşılığını verir.",
+   "translator": "Diyanet İşleri"
+  },
+  "id": {
+   "text": "Barangsiapa yang memberikan syafa'at yang baik, niscaya ia akan memperoleh bahagian (pahala) dari padanya. Dan barangsiapa memberi syafa'at yang buruk, niscaya ia akan memikul bahagian (dosa) dari padanya. Allah Maha Kuasa atas segala sesuatu.",
+   "translator": "Kementerian Agama RI"
+  },
+  "ru": {
+   "text": "Кто будет ходатайствовать хорошим заступничеством, тому оно станет уделом. А кто будет ходатайствовать дурным заступничеством, тому оно станет ношей. Аллах наблюдает за всякой вещью.",
+   "translator": "Elmir Kuliev"
+  }
+ },
+ "source": "https://api.alquran.cloud/v1/ayah/4:85/editions/quran-uthmani,en.sahih,nl.siregar,fr.hamidullah,de.bubenheim,es.garcia,it.piccardo,tr.diyanet,id.indonesian,ru.kuliev"
+}

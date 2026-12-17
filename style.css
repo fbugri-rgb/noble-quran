@@ -137,3 +137,8 @@ footer{padding:3rem 0 4rem;color:var(--faint);font-size:.92rem}
 /* The store badges: official artwork, kept at one height. */
 .stores{display:flex;gap:.8rem;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:1.8rem}
 .stores img{height:54px;width:auto;display:block}
+
+/* The QR code under the badges, and the way to the printable materials. */
+.qr-get{display:flex;align-items:center;justify-content:center;gap:1.2rem;margin-top:2rem;flex-wrap:wrap}
+.qr-get img{width:150px;height:150px;background:#fff;border-radius:8px;padding:6px}
+.qr-get p{max-width:30ch;text-align:left;font-size:.95rem}

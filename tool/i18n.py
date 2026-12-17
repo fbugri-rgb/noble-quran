@@ -36,7 +36,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STRINGS = ROOT / 'strings'
-PAGES = ['index.html', 'privacy.html', 'support.html', 'app.html']
+PAGES = ['index.html', 'privacy.html', 'support.html', 'app.html', 'spread.html']
 
 SKIP_TAGS = {'script', 'style'}
 
@@ -253,7 +253,7 @@ def localise(markup: str, code: str, page: str, languages: list[str]) -> str:
     # copy of it: without this they accumulate a set per build.
     markup = ALTERNATE.sub('', markup)
     markup = markup.replace('<html lang="en">', f'<html lang="{code}">', 1)
-    markup = re.sub(r'(src|href)="(img/|style\.css)', r'\1="../\2', markup)
+    markup = re.sub(r'(src|href)="(img/|style\.css|downloads/)', r'\1="../\2', markup)
     # The cover's own script loads its five plates by relative path. Left
     # alone, a page in /nl/ asks for /nl/img/cover_iron.webp, the images never
     # arrive, and the canvas waits for ever -- which is what an empty hero
@@ -266,7 +266,8 @@ def localise(markup: str, code: str, page: str, languages: list[str]) -> str:
     markup = markup.replace(SITE + f'{code}/img/', SITE + 'img/')
     # The store badges and the share card exist in every language; the
     # English page names the -en file and each language takes its own.
-    markup = re.sub(r'(img/(?:badges/appstore|badges/googleplay|share))-en\.', rf'\1-{code}.', markup)
+    markup = re.sub(r'((?:img/(?:badges/appstore|badges/googleplay|share|qr/qr|print/poster|print/sticker))|'
+                    r'(?:downloads/(?:poster|stickers|sticker)))-en\.', rf'\1-{code}.', markup)
     markup = markup.replace('href="' + SITE, 'href="' + SITE + f'{code}/')
     markup = markup.replace('</head>', alternates(page, languages) + '\n</head>', 1)
     markup = markup.replace('</footer>', switcher(code, page, languages) + '\n</footer>', 1)
